@@ -1,0 +1,5 @@
+1.reflection questions ---- mocking allows you to test more , more easily with patchs
+
+2.side_effect because you can fill in peramitors, and choose whatever class you are testing.
+
+3.for me what went wrong was having variables that were empty also not having return none did not let me run my test.
